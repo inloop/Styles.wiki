@@ -9,6 +9,7 @@ If you apply any text style on you text field or text view, the styling framewor
 - [Text Effects](#texteffects)
 
 ## General setup
+Properties to be set on TextStyle are
 * font
 * foregroundColor
 * backgroundColor
