@@ -68,6 +68,7 @@ let roundedCorners = ViewStyle(
 )
 
 UITextField.appearance().setViewStyle(redBorder, for: .editing)
+// It throws an assertion error because rounded corners is missing .borderColor & .borderWidth 
 UITextField.appearance().setViewStyle(roundedCorners, for: .inactive)
 ```
 
