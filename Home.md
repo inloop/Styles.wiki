@@ -5,5 +5,5 @@
 <p>Styles is a powerful framework which helps you to centralize the <b>styling</b> of your app.</p>
 
 ## Features
-* ViewStyle
+* [ViewStyle](https://github.com/inloop/Styles/wiki/ViewStyle-usage-guide)
 * TextStyle
