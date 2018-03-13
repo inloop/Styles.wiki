@@ -2,8 +2,8 @@
 <sup>Artwork: <a href="https://www.webumenia.sk/dielo/SVK:SNG.K_8572">Josef Čapek - 7. Povídání o pejskovi a kočičce (7/43)</a></sup>
 
 # Styles
-<p>Styles is a powerful framework which helps you to centralize the <b>styling</b> of your app.</p>
+<p>Styles is a powerful framework which helps you to centralize the <b>styling</b> of your app. If you ever experienced difficulties by changing overall app background color, here you are. Try styles and never ever bother with design changes.</p>
 
-## Features
+## Features & Usage guides
 * [ViewStyle](https://github.com/inloop/Styles/wiki/ViewStyle-usage-guide)
 * TextStyle
