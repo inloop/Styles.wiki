@@ -8,8 +8,7 @@ If you apply any text style on you text field or text view, the styling framewor
 - [Combining TextStyle](#combining-textstyle)
 - [Text Effects](#texteffects)
 
-## General setup
-TextStyle allows you to set:
+## General setup
 * font
 * foregroundColor
 * backgroundColor
