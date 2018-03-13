@@ -30,7 +30,7 @@ It allows you to decorate the text by its Style which provides line of `[.single
 ### Shadow
 Defines properties for applying shadow to text. You can pick from `[color, opacity, offset, radius, shouldRasterizeLayer, rasterizationScale]` properties.
 
-### General usage example
+### General usage example
 
 ```swift
 let h1 = TextStyle(
