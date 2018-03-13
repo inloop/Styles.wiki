@@ -9,7 +9,7 @@ It allows you to apply certain properties to any `UIView` subclass providing the
 
 
 ## General Setup
-Within general setup view styles provides properties of [.backgroundColor, .tintColor, .borderColor, .borderWidth, .cornerRadius, .opacity, .shadow]. You can set any of these properties to any view you choose. 
+Within general setup view styles provides properties of `[.backgroundColor, .tintColor, .borderColor, .borderWidth, .cornerRadius, .opacity, .shadow]`. You can set any of these properties to any view you choose. 
 ```swift
 
 let pill = ViewStyle(
